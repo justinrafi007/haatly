@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Discover everyday finds from independent sellers across Bangladesh with Haatly."
+    />
+    <title>Haatly — Independent shops, one marketplace</title>
+    <link rel="icon" href="/logo.svg" />
+    <link
+      rel="preload"
+      href="/font.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap navbar">
+        <a href="/" class="logo"
+          ><img src="/logo.svg" width="37" height="40" alt="" />Haatly</a
+        >
+        <div class="search">
+          <svg class="icon"><use href="/icons.svg#search" /></svg
+          ><input
+            id="search"
+            type="search"
+            aria-label="Search products and stores"
+            placeholder="Search products, brands, and stores..."
+          /><kbd>/</kbd>
+        </div>
+        <nav aria-label="Account and shopping" id="actions"></nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="hero" id="hero">
+        <div class="offer">
+          <svg class="icon"><use href="/icons.svg#badge-percent" /></svg>Up to
+          30% off
+        </div>
+        <h1>Fresh finds for<br />everyday life.</h1>
+        <button class="primary" data-do="deals">
+          Shop deals
+          <svg class="icon"><use href="/icons.svg#arrow-right" /></svg>
+        </button>
+      </section>
+      <nav id="categories" aria-label="Shop by category"></nav>
+      <section id="catalog" aria-label="Product catalog">
+        <div class="toolbar">
+          <h2 id="heading">Trending now</h2>
+          <div class="tools">
+            <button
+              id="filters"
+              aria-label="Filters"
+              data-do="filters"
+            ></button>
+            <label class="sort"
+              ><span>Sort by</span
+              ><select aria-label="Sort products" id="sort">
+                <option value="default">Featured</option>
+                <option value="rating">Top rated</option>
+                <option value="new">Newest</option>
+                <option value="low">Price low to high</option>
+                <option value="high">Price high to low</option></select
+              ><svg class="icon"><use href="/icons.svg#chevron-down" /></svg
+            ></label>
+          </div>
+        </div>
+        <div id="chips"></div>
+        <div id="grid" aria-live="polite">Loading products…</div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <strong>Haatly</strong> <span>Independent stores across Bangladesh</span
+        ><button data-do="orders">My orders</button
+        ><button data-do="seller">Seller center</button>
+      </div>
+    </footer>
+    <dialog id="panel" aria-labelledby="panel-title"></dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>
